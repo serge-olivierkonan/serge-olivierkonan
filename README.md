@@ -1,6 +1,6 @@
 # Serge-Olivier Konan
 
-Product Manager for connected hardware and IoT. I work on lifecycle, pricing, interoperability, product security and international go-to-market for smart metering and utilities.
+Product Manager for Connected devices & IoT. I work on lifecycle, pricing, interoperability, product security and international go-to-market for smart metering and utilities.
 
 French native, English professional. Based in Budapest, working across European and Asia-Pacific markets.
 
